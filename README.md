@@ -4,9 +4,11 @@
 
 <a href="https://github.com/PassByYou888"><img src="assets/family_trio.png" alt="老张、小张与大肥鱼" width="860" /></a>
 
-**从 Pascal / C++ 出发的老张，爱竖大拇指的小张，和端着一碗白米饭的大肥鱼。**
+**老张曾经是 C++ 和 Pascal 的铁粉，如今在 AI 时代是所有语言的铁粉。**
 
-Pascal / C++ 出身 · 全栈 · AI 时代万金油 · 所有语言的铁粉 · [zpascal.net](https://zpascal.net)
+爱竖大拇指的小张，和端着一碗白米饭的大肥鱼，也在这里。
+
+[zpascal.net](https://zpascal.net)
 
 </div>
 
@@ -14,8 +16,8 @@ Pascal / C++ 出身 · 全栈 · AI 时代万金油 · 所有语言的铁粉 · 
 
 ## 关于我
 
-- 老张从 Pascal 和 C++ 的铁粉起步，后来一路做成全栈，如今在 AI 时代当一名「万金油」——所有语言都愿意上手，也都真心喜欢。
-- 喜欢把一件事从底层做到前面：基础库、音视频编解码、IPC / 跨语言 RPC、服务端、桌面端，以及 Python / C++ / Pascal 多语言工程和 AI Agent。
+- 老张曾经是 C++ 和 Pascal 的铁粉，如今在 AI 时代是所有语言的铁粉。
+- 喜欢把一件事从底层做到前面：基础库、音视频编解码、IPC / 跨语言 RPC、服务端、桌面端，以及 Python / C++ / Pascal 等多语言工程和 AI Agent。
 - 在 AI 时代继续做能用很多年的工具：维护 Z 系开源项目、LingoFuse 跨语言运行时，以及 TTS / ASR / 视觉等本地 AI 工程；代码放在 GitHub 与 Gitee，模型和权重在 ModelScope 安家。
 - 主页：[github.com/PassByYou888](https://github.com/PassByYou888) · Gitee：[gitee.com/passbyyou888](https://gitee.com/passbyyou888) · 站点：[zpascal.net](https://zpascal.net)
 
