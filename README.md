@@ -21,6 +21,12 @@
 - 在 AI 时代继续做能用很多年的工具：维护 Z 系开源项目、LingoFuse 跨语言运行时，以及 TTS / ASR / 视觉等本地 AI 工程；代码放在 GitHub 与 Gitee，模型和权重在 ModelScope 安家。
 - 主页：[github.com/PassByYou888](https://github.com/PassByYou888) · Gitee：[gitee.com/passbyyou888](https://gitee.com/passbyyou888) · 站点：[zpascal.net](https://zpascal.net)
 
+## 从这里开始
+
+- **[Z-Studio](https://zpascal.net/zstudio.html)** — 把 Z 系开源仓库、Demo、模型与知识装进一个可搜索的 Windows 本地工作台（[源码](https://github.com/PassByYou888/Z-Studio)）。
+- **[能力目录](https://zpascal.net/capabilities.html)** — 22 个可交付能力：语音、视觉、图表、媒体、工业、系统与桌面工具。
+- **[真实截图图库](https://zpascal.net/gallery.html)** — 2,187 张来自 Z 系公开仓库的真实界面截图，按能力与仓库检索。
+- **[AI 可读目录](https://zpascal.net/llms.txt)** — llms.txt / catalog.json，方便智能体与搜索引擎理解 Z 系能力。
 ## 老张的小团队
 
 <p align="center">
