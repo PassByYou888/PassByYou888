@@ -19,8 +19,38 @@
 - 老张曾经是 C++ 和 Pascal 的铁粉，如今在 AI 时代是所有语言的铁粉。
 - 喜欢把一件事从底层做到前面：基础库、音视频编解码、IPC / 跨语言 RPC、服务端、桌面端，以及 Python / C++ / Pascal 等多语言工程和 AI Agent。
 - 在 AI 时代继续做能用很多年的工具：维护 Z 系开源项目、LingoFuse 跨语言运行时，以及覆盖桌面、跨端、语音、视觉和本地 AI 的工程工具；代码放在 GitHub 与 Gitee，模型和权重在 ModelScope 安家。
-- 主页：[github.com/PassByYou888](https://github.com/PassByYou888) · Gitee：[gitee.com/passbyyou888](https://gitee.com/passbyyou888) · 站点：[zpascal.net](https://zpascal.net/?utm_source=github&utm_medium=profile_readme&utm_campaign=profile_20261230) · 最近更新：2026-12-30
+- 主页：[github.com/PassByYou888](https://github.com/PassByYou888) · Gitee：[gitee.com/passbyyou888](https://gitee.com/passbyyou888) · 站点：[zpascal.net](https://zpascal.net/?utm_source=github&utm_medium=profile_readme&utm_campaign=profile_20261230) · 最近更新：2027-01-01
 
+## 最近进展：关于近期高频推送（2027-01-01）
+
+最近仓库推送量明显增多，先把情况说清楚。
+
+- **发生了什么**：前段时间把开发提交权交给 AI，项目推进速度大幅加快，规模已接近 150 个。AI 批量提交让累计推送达到上万次量级，期间触发 GitHub 反滥用机制，被误标为 SPAM；后来经过复核，误标已经解除，账号与仓库访问恢复正常。
+- **为什么现在还有推送**：规划方案已经给出并在推进中，但收敛需要过程；目前每天仍会有零碎的几百到上千次提交。软件还在进化迭代，但不会无限扩张：软件有周期，扩张之后会进入收敛和收尾。
+- **什么时候收尾**：最关键看一个指标——**增长是否停止**。只要新增停下来，后面的收尾就有止境，不会无限期补下去。
+- **现在走的路**：不是推倒重来，而是把已经推送过的项目问题逐个解决，再以打补丁的方式推一次。32 工具大型体系已从大规模 AI 自由发挥，转入手动 / 半手动重整：先定结构和架构，再按统一节奏手改、验收、收口。
+
+[详细说明](https://zpascal.net/forum/t/14)
+
+<p align="center">
+  <img src="assets/push_status_timeline.png" alt="最近为什么推送这么多：时间线" width="860" />
+</p>
+
+<p align="center"><sub>图 1：从开发提速、集中推送、被误标 SPAM，到恢复正常的经过。</sub></p>
+
+<p align="center">
+  <img src="assets/push_status_workflow.png" alt="先清旧账再打补丁重推：工作图" width="860" />
+</p>
+
+<p align="center"><sub>图 2：当前路线——盘清项目、人工复查、修复问题、打补丁重推、回归说明。</sub></p>
+
+<p align="center">
+  <img src="assets/push_status_plan.png" alt="增长停了收尾才有止境：计划图" width="860" />
+</p>
+
+<p align="center"><sub>图 3：什么时候收尾——盯住“增长停了”，收尾才有止境。</sub></p>
+
+一句话：这不是刷量，是开发方式切换带来的阵痛；项目继续做，旧账逐个清，增长停了，收尾就有止境。
 ## 从这里开始
 
 - **[Z-Studio 2.15](https://zpascal.net/zstudio.html?utm_source=github&utm_medium=profile_readme&utm_campaign=profile_20261230)** — 把 Z 系项目、Demo、模型、知识与工具更新装进一个网站数据驱动的 Windows 本地工作台，内置 MCP 服务与 Z-AgentHub 接入（[源码](https://github.com/PassByYou888/Z-Studio)）。
@@ -42,6 +72,8 @@
 ## English
 
 Hi, I'm Lao Zhang (PassByYou888). Long-time C++ and Pascal fan; these days I use AI agents together with my kid-agent Xiao Zhang to maintain a family of pure Object Pascal libraries, cross-language runtimes, local-AI desktop tools and developer workbenches.
+
+**Recent update (2027-01-01):** After handing development commits to AI agents, the project family has grown to nearly 150 projects and total pushes reached tens of thousands, briefly triggering a GitHub SPAM flag that has since been removed. The cleanup plan is in progress, with scattered hundreds to a thousand-plus commits per day. The key metric is whether growth stops: once growth stops, wrap-up has a boundary. I am fixing issues in already-pushed projects and re-pushing them as patches. [Details](https://zpascal.net/forum/t/14)
 
 - **[Z-Studio 2.15](https://zpascal.net/zstudio.html?utm_source=github&utm_medium=profile_readme&utm_campaign=profile_20261230)** — website-driven Windows desktop launcher for Z-series projects, demos, models and knowledge, with native MCP integration and Z-AgentHub wiring.
 - **[Z-Prompt Studio 1.0](https://github.com/PassByYou888/Z-Prompt-Studio)** — local prompt asset workbench: record, polish, store and reuse prompts; Lazarus/FPC desktop UI + CLI + MCP stdio server, SQLite, light and dark themes.
